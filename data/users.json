@@ -1,0 +1,79 @@
+[
+  {
+    "fullName": "System Admin",
+    "username": "admin",
+    "password": "password123",
+    "role": "admin",
+    "_id": "1777386214875"
+  },
+  {
+    "fullName": "Aryan Sharma",
+    "username": "aryan",
+    "password": "password123",
+    "role": "user",
+    "_id": "1777386214876"
+  },
+  {
+    "fullName": "Isha Gupta",
+    "username": "isha",
+    "password": "password123",
+    "role": "user",
+    "_id": "1777386214876"
+  },
+  {
+    "fullName": "Rohan Varma",
+    "username": "rohan",
+    "password": "password123",
+    "role": "user",
+    "_id": "1777386214876"
+  },
+  {
+    "fullName": "Ananya Iyer",
+    "username": "ananya",
+    "password": "password123",
+    "role": "user",
+    "_id": "1777386214876"
+  },
+  {
+    "fullName": "Vikram Singh",
+    "username": "vikram",
+    "password": "password123",
+    "role": "user",
+    "_id": "1777386214876"
+  },
+  {
+    "fullName": "Sanya Malhotra",
+    "username": "sanya",
+    "password": "password123",
+    "role": "user",
+    "_id": "1777386214876"
+  },
+  {
+    "fullName": "Kabir Das",
+    "username": "kabir",
+    "password": "password123",
+    "role": "user",
+    "_id": "1777386214876"
+  },
+  {
+    "fullName": "Meera Bai",
+    "username": "meera",
+    "password": "password123",
+    "role": "user",
+    "_id": "1777386214876"
+  },
+  {
+    "fullName": "Arjun Reddy",
+    "username": "arjun",
+    "password": "password123",
+    "role": "user",
+    "_id": "1777386214876"
+  },
+  {
+    "fullName": "ok",
+    "username": "ok@kok",
+    "password": "$2b$10$S4nCaaroamEWWNEbweOe1OFJE34EVZB73Kgd4xXJAgWygH3AiZWki",
+    "role": "user",
+    "_id": "1777386406085"
+  }
+]

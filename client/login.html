@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Bharat Lumina</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-page">
+
+    <div class="auth-card">
+        <h2><i class="fas fa-om"></i> Bharat Lumina</h2>
+        <p>Welcome back! Access your library account.</p>
+        
+        <form id="loginForm">
+            <div class="form-group">
+                <label>Username</label>
+                <input type="text" id="loginUsername" placeholder="Enter your username" required>
+            </div>
+            <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="loginPassword" placeholder="Enter your password" required>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; margin-top: 1rem;">
+                Login to Account
+            </button>
+        </form>
+
+        <div class="auth-footer">
+            Don't have an account? <a href="register.html">Join Lumina</a>
+        </div>
+
+        <div class="landing-stats" style="margin-top: 3rem; gap: 1.5rem; justify-content: space-around;">
+            <div class="l-stat">
+                <span class="num" style="font-size: 1.5rem;" id="stat-total-books">--</span>
+                <span class="lab" style="font-size: 0.6rem;">Books</span>
+            </div>
+            <div class="l-stat">
+                <span class="num" style="font-size: 1.5rem;" id="stat-issued-books">--</span>
+                <span class="lab" style="font-size: 0.6rem;">Issued</span>
+            </div>
+            <div class="l-stat">
+                <span class="num" style="font-size: 1.5rem;" id="stat-total-users">--</span>
+                <span class="lab" style="font-size: 0.6rem;">Members</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

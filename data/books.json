@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Discovery of India",
+    "author": "Jawaharlal Nehru",
+    "category": "History",
+    "isbn": "978-0143031031",
+    "_id": "1777386214876",
+    "isAvailable": true
+  },
+  {
+    "title": "The Guide",
+    "author": "R.K. Narayan",
+    "category": "Fiction",
+    "isbn": "978-0143039648",
+    "_id": "1777386214876",
+    "isAvailable": true
+  },
+  {
+    "title": "Wings of Fire",
+    "author": "A.P.J. Abdul Kalam",
+    "category": "Autobiography",
+    "isbn": "978-8173711466",
+    "_id": "1777386214876",
+    "isAvailable": true
+  },
+  {
+    "title": "Godaan",
+    "author": "Munshi Premchand",
+    "category": "Classic",
+    "isbn": "978-8121606455",
+    "_id": "1777386214877",
+    "isAvailable": true
+  },
+  {
+    "title": "Train to Pakistan",
+    "author": "Khushwant Singh",
+    "category": "History",
+    "isbn": "978-0143065883",
+    "_id": "1777386214877",
+    "isAvailable": true
+  },
+  {
+    "title": "The God of Small Things",
+    "author": "Arundhati Roy",
+    "category": "Fiction",
+    "isbn": "978-0143033318",
+    "_id": "1777386214877",
+    "isAvailable": true
+  },
+  {
+    "title": "Mahabharata",
+    "author": "C. Rajagopalachari",
+    "category": "Epic",
+    "isbn": "978-8172763688",
+    "_id": "1777386214877",
+    "isAvailable": true
+  },
+  {
+    "title": "The White Tiger",
+    "author": "Aravind Adiga",
+    "category": "Fiction",
+    "isbn": "978-1416562603",
+    "_id": "1777386214877",
+    "isAvailable": true
+  },
+  {
+    "title": "The Argumentative Indian",
+    "author": "Amartya Sen",
+    "category": "Philosophy",
+    "isbn": "978-0312426026",
+    "_id": "1777386214877",
+    "isAvailable": true
+  },
+  {
+    "title": "Malgudi Days",
+    "author": "R.K. Narayan",
+    "category": "Short Stories",
+    "isbn": "978-0142437360",
+    "_id": "1777386214877",
+    "isAvailable": true
+  }
+]
